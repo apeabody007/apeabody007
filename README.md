@@ -2,9 +2,9 @@
 
 **Director of Technology @Doctor Asphalt LLC**
 
-I build software that real crews and estimators rely on every day. I'm currently building the ops platform for [Doctor Asphalt LLC](https://doctorasphaltllc.com) (estimating, scheduling, job costing, and satellite auto-takeoff), designed around one metric: actual cost the day after the job.
+I build software that real crews and estimators rely on every day. I'm currently building the operating system for [Doctor Asphalt LLC](https://doctorasphaltllc.com): bidding, scheduling, field operations, fleet, safety, invoicing, and job costing, designed around one metric: actual cost the day after the job. Its crew app, [DA Ultimate](https://apps.apple.com/us/app/da-ultimate/id6776881348), is live on the App Store.
 
-Side work: PipeBook (#23 Paid Productivity), WagePin, Python systems, Claude plugins, and game prototypes. Small, sharp tools. No subscriptions. Built to be used.
+Side work: PipeBook (#23 Paid Productivity), three games for iPhone Duo, WagePin, Mac apps, and Claude plugins. Small, sharp software. No subscriptions. Built to be used.
 
 ---
 
@@ -12,6 +12,9 @@ Side work: PipeBook (#23 Paid Productivity), WagePin, Python systems, Claude plu
 
 **[PipeBook](https://pipebook.app)** · TypeScript · Expo / React Native · [App Store](https://apps.apple.com/us/app/pipebook-pipefitter-reference/id6795305963) · source private <br>
 A pipefitter's pocket reference and field calculators, live on the iOS App Store, where it peaked at #23 in paid Productivity. One-time purchase, fully offline, no ads or subscription. Trade data is cross-verified across published manufacturer catalogs, and every calculator formula is backed by a 900+ assertion math audit.
+
+**iPhone Duo games** · Swift · free on the App Store <br>
+Three games built around the fold of the iPhone Duo. [Knotty Navy](https://aaronpeabody.dev/knotty-navy/), the classic sea battle with wooden toy boats: shut the phone to pass it. [DuoBox](https://aaronpeabody.dev/duobox/), an accordion you play by folding the phone to work the bellows. [Shut the Fold](https://aaronpeabody.dev/shut-the-fold/), the old pub dice game: shut the phone to shake the dice, open it to roll.
 
 **[WagePin](https://wagepin.com)** · TypeScript · Next.js · source private <br>
 Davis-Bacon prevailing wage monitoring for contractors. Pins the wage determination revision that legally applied on your bid date (FAR 22.404-6), shows classification-level diffs when DOL revises rates, and emails alerts on substantive changes. Covers all 50 states plus DC, refreshed nightly from SAM.gov.
@@ -50,7 +53,12 @@ Ten fruit flies, wired from a real fly's connectome, learn to find the striped g
 
 ### At work
 
-**DA Intelligence** (private) is Doctor Asphalt's operations platform, live in production. A TypeScript monorepo housing a React Native / Expo crew app that puts scheduling, time tracking, and daily cost reporting in field crews' hands, plus a web dashboard giving the ops team real-time project status, crew utilization, and next-day bid-vs-actual margins. Built on an Express REST API, PostgreSQL / Drizzle ORM, and Clerk role-based auth, with Google Drive and QuickBooks integrations and over-the-air mobile releases.
+**DAi** (private) is Doctor Asphalt's operating system, live in production. I lead it and write most of it. A TypeScript monorepo with a web app that gives the office real-time project status, crew utilization, and next-day bid-vs-actual margins, plus the crew app below.
+
+**[DA Ultimate](https://apps.apple.com/us/app/da-ultimate/id6776881348)** · React Native / Expo · App Store, DA employees only <br>
+The field app for Doctor Asphalt's crews and salesmen, live on the App Store since November 2026: today's job, photos that prove the work, and hours and materials sent from the job site. It signs in with a DAi account, and everything sent lands in DAi.
+
+Both run on an Express REST API, PostgreSQL / Drizzle ORM, and Clerk role-based auth, with Google Drive, QuickBooks, and HubSpot integrations and over-the-air mobile releases.
 
 ---
 
