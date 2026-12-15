@@ -4,7 +4,7 @@
 
 I build software that real crews and estimators rely on every day. I'm currently building the operating system for [Doctor Asphalt LLC](https://doctorasphaltllc.com): bidding, scheduling, field operations, fleet, safety, invoicing, and job costing, designed around one metric: actual cost the day after the job. Its crew app, [DA Ultimate](https://apps.apple.com/us/app/da-ultimate/id6776881348), is live on the App Store.
 
-Side work: PipeBook (#23 Paid Productivity), three games for iPhone Duo, WagePin, Mac apps, and Claude plugins. Small, sharp software. No subscriptions. Built to be used.
+Side work: PipeBook (#23 Paid Productivity), three games for iPhone Duo, Mac apps, and Claude plugins. Small, sharp software. No subscriptions. Built to be used.
 
 ---
 
@@ -15,9 +15,6 @@ A pipefitter's pocket reference and field calculators, live on the iOS App Store
 
 **iPhone Duo games** · Swift · free on the App Store <br>
 Three games built around the fold of the iPhone Duo. [Knotty Navy](https://aaronpeabody.dev/knotty-navy/), the classic sea battle with wooden toy boats: shut the phone to pass it. [DuoBox](https://aaronpeabody.dev/duobox/), an accordion you play by folding the phone to work the bellows. [Shut the Fold](https://aaronpeabody.dev/shut-the-fold/), the old pub dice game: shut the phone to shake the dice, open it to roll.
-
-**[WagePin](https://wagepin.com)** · TypeScript · Next.js · source private <br>
-Davis-Bacon prevailing wage monitoring for contractors. Pins the wage determination revision that legally applied on your bid date (FAR 22.404-6), shows classification-level diffs when DOL revises rates, and emails alerts on substantive changes. Covers all 50 states plus DC, refreshed nightly from SAM.gov.
 
 **[GEO: The Kalshi Weather Bot](https://github.com/apeabody007/geo-demo)** · Python · PWA · [live demo](https://apeabody007.github.io/geo-demo/) · demo repo, full source private <br>
 An algorithmic trading bot on Kalshi's CFTC-regulated weather markets. Six-model ensemble with per-station bias correction and quarter-Kelly sizing, identifying mispriced YES/NO contracts on daily high temps across 20 U.S. cities. Python 3.11, 600+ tests.
@@ -37,9 +34,6 @@ A playable piano for any website, on Cmd+K. One script tag, no dependencies and 
 
 **[Quant-toolkit](https://github.com/apeabody007/Quant-toolkit)** · Python · MIT <br>
 A Claude plugin for prediction-market trading: Kelly sizing, calibration audits, a backtest harness, EMOS bias correction, P&L attribution, maker pricing, and pre-flight safety checks. Venue-agnostic, distilled from the live bot above.
-
-**[futurepickleballcourt](https://github.com/apeabody007/futurepickleballcourt)** · Python · open data · [live](https://futurepickleballcourt.com) <br>
-What communities actually signed with data centers: every executed agreement scored against the same ten terms, with a citation to the page or section that backs each one. One JSON file per deal, unknown shown as unknown rather than as a pass or a fail, and corrections by pull request or by email with no GitHub account needed.
 
 **[Digits](https://github.com/apeabody007/Digits)** · Python · MIT <br>
 A zero-dependency MCP server and Claude plugin that connects Claude to Apple Numbers via AppleScript: read, write, and manipulate spreadsheets directly.
